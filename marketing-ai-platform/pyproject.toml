@@ -1,0 +1,20 @@
+[project]
+name = "marketing-ai-platform"
+version = "0.1.0"
+description = "Enterprise AI Marketing Automation"
+requires-python = ">=3.10"
+
+[tool.ruff]
+# Ruff is a modern, fast linter replacing Flake8/Black
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I"] # Errors, Formatting, Bugbear, Imports
+ignore = []
+
+[tool.mypy]
+# Static Type Checking configuration
+python_version = "3.10"
+strict = true
+ignore_missing_imports = true
